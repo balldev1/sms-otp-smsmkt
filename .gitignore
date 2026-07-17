@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env.local
+.env*.local
+*.tsbuildinfo
+
+# เก็บโครงไฟล์ไว้ แต่ไม่ commit log ข้อมูลทดสอบจริง (มีเบอร์โทร/token จริง)
+data/sms-logs.json
+data/otp-logs.json
